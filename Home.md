@@ -1,1 +1,1 @@
-Notes 
+Polar Hackathon Presentation: https://docs.google.com/presentation/d/17UmwfpXbLR_Kh43RvQ5B50u56Ls5d7xpzzfvUOpJTzM/edit?ts=5984843f#slide=id.g24bd8300b8_0_28
